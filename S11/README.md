@@ -30,6 +30,9 @@ A blank cell means the information is missing. A label such as `No agriculture` 
 | `political_levels_above_community` | Number of levels of political authority above the local community (0–4). Zero means the community governed itself. |
 | `slavery` | Whether slavery was recorded as present or as absent or rare. |
 | `agricultural_division_of_labour` | How women and men shared agricultural work, where agriculture was practiced. |
+| `descent_rule` | How people trace descent. For example, patrilineal descent follows the father’s line, matrilineal descent follows the mother’s line, and bilateral descent recognizes relatives through both parents. The column keeps all seven Atlas categories. [EA043](https://d-place.org/parameters/EA043) |
+| `postmarital_residence` | Where spouses usually live after marriage. For example, patrilocal means near the husband’s male paternal kin, matrilocal means near the wife’s female maternal kin, and neolocal means the couple establishes a home independently of either family. [EA012](https://d-place.org/parameters/EA012) |
+| `first_cousin_marriage` | Which first cousins a person is allowed to marry. The Atlas rules are grouped as `None permitted`, `Some permitted` or `All permitted`. “Some” means that permission depends on which relatives connect the cousins. [EA023](https://d-place.org/parameters/EA023) |
 
 ## Population and settlement
 
